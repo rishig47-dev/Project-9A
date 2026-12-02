@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Training outputs and large artifacts (regenerate with scripts/train.py)
+outputs/
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.plan
+trt_cache/
+gallery.npz
+jetson_bundle/
+jetson_bundle.zip
+
+# Data (synthetic data is generated on the fly; real datasets must not be committed)
+data/
+datasets/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+paper/*.pdf
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
